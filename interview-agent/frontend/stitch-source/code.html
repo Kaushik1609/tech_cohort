@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Landing - TECH_COHORT</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#360f00",
+                    "on-surface-variant": "#434655",
+                    "status-error": "#EF4444",
+                    "on-primary-fixed": "#00174b",
+                    "surface-container-low": "#f3f3fe",
+                    "on-background": "#191b23",
+                    "surface-variant": "#e1e2ed",
+                    "tertiary": "#943700",
+                    "surface-container-high": "#e7e7f3",
+                    "on-surface": "#191b23",
+                    "tertiary-fixed": "#ffdbcd",
+                    "surface": "#faf8ff",
+                    "on-secondary-fixed-variant": "#3f465c",
+                    "on-tertiary-fixed-variant": "#7d2d00",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#faf8ff",
+                    "inverse-primary": "#b4c5ff",
+                    "on-primary-container": "#eeefff",
+                    "inverse-on-surface": "#f0f0fb",
+                    "surface-container-highest": "#e1e2ed",
+                    "surface-gray": "#F8FAFC",
+                    "on-error": "#ffffff",
+                    "on-secondary-container": "#5c647a",
+                    "secondary-fixed-dim": "#bec6e0",
+                    "secondary-container": "#dae2fd",
+                    "status-success": "#10B981",
+                    "on-primary-fixed-variant": "#003ea8",
+                    "surface-tint": "#0053db",
+                    "outline": "#737686",
+                    "surface-container": "#ededf9",
+                    "primary-container": "#2563eb",
+                    "on-primary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "primary-fixed-dim": "#b4c5ff",
+                    "border-subtle": "#E2E8F0",
+                    "secondary": "#565e74",
+                    "on-secondary-fixed": "#131b2e",
+                    "tertiary-container": "#bc4800",
+                    "surface-dim": "#d9d9e5",
+                    "on-tertiary-container": "#ffede6",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#ffb596",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "primary": "#004ac6",
+                    "inverse-surface": "#2e3039",
+                    "outline-variant": "#c3c6d7",
+                    "error-container": "#ffdad6",
+                    "background": "#faf8ff",
+                    "status-warning": "#F59E0B",
+                    "secondary-fixed": "#dae2fd",
+                    "primary-fixed": "#dbe1ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-lg": "24px",
+                    "base": "4px",
+                    "stack-md": "16px",
+                    "stack-sm": "8px",
+                    "gutter-mobile": "12px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Hanken Grotesk"],
+                    "headline-lg": ["Hanken Grotesk"],
+                    "label-caps": ["JetBrains Mono"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "headline-lg-mobile": ["Hanken Grotesk"],
+                    "label-code": ["JetBrains Mono"]
+            },
+            "fontSize": {
+                    "headline-md": ["18px", {"lineHeight": "24px", "fontWeight": "700"}],
+                    "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["11px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                    "label-code": ["12px", {"lineHeight": "16px", "fontWeight": "500"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body { background-color: #ffffff; color: #191b23; margin: 0; padding-top: 56px; }
+        .feature-card { transition: border-color 0.2s ease, transform 0.2s ease; }
+        .feature-card:hover { border-color: #2563eb; transform: translateY(-2px); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface font-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-margin-mobile h-14 w-full bg-surface dark:bg-background border-b border-border-subtle dark:border-outline-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="terminal">terminal</span>
+<span class="font-label-caps text-label-caps tracking-widest text-on-surface dark:text-on-background">TECH_COHORT</span>
+</div>
+<button class="bg-primary-container text-on-primary font-body-md px-4 py-2 rounded-lg font-bold hover:bg-surface-tint active:scale-95 duration-150 transition-colors">Start Interview</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-4xl mx-auto px-margin-mobile py-stack-lg min-h-screen flex flex-col gap-stack-lg">
+<!-- Hero Section -->
+<section class="flex flex-col items-center justify-center text-center py-12 gap-stack-md mt-8">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg max-w-2xl text-on-surface">Your AI Technical Interviewer</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">Technical interviews grounded in what you actually built. Utilitarian, rigorous, and completely devoid of fluff.</p>
+<div class="mt-4">
+<button class="bg-primary-container text-on-primary font-body-lg px-8 py-3 rounded-lg font-bold hover:bg-surface-tint active:scale-95 duration-150 transition-colors w-full md:w-auto">Start Interview</button>
+</div>
+<!-- Trust Strip (Pills) -->
+<div class="flex flex-wrap justify-center gap-stack-sm mt-8 pt-8 border-t border-border-subtle w-full max-w-3xl">
+<span class="font-label-caps text-label-caps uppercase bg-surface-container text-on-surface-variant px-3 py-1 rounded-full border border-border-subtle">RAG</span>
+<span class="font-label-caps text-label-caps uppercase bg-surface-container text-on-surface-variant px-3 py-1 rounded-full border border-border-subtle">Vector DBs</span>
+<span class="font-label-caps text-label-caps uppercase bg-surface-container text-on-surface-variant px-3 py-1 rounded-full border border-border-subtle">Prompt Engineering</span>
+<span class="font-label-caps text-label-caps uppercase bg-surface-container text-on-surface-variant px-3 py-1 rounded-full border border-border-subtle">Agentic AI</span>
+<span class="font-label-caps text-label-caps uppercase bg-surface-container text-on-surface-variant px-3 py-1 rounded-full border border-border-subtle">MCP</span>
+</div>
+</section>
+<!-- Feature Cards Grid (Bento style approach for md+) -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-stack-md w-full pb-12">
+<div class="feature-card bg-surface-gray border border-border-subtle rounded-xl p-stack-md flex flex-col gap-stack-sm items-start">
+<div class="w-10 h-10 border border-border-subtle rounded flex items-center justify-center text-primary-container mb-2 bg-surface-container-lowest">
+<span class="material-symbols-outlined" data-icon="architecture">architecture</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Grounded in your real progress</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">We index your actual codebase and architecture docs. The AI asks questions based solely on your specific implementations.</p>
+</div>
+<div class="feature-card bg-surface-gray border border-border-subtle rounded-xl p-stack-md flex flex-col gap-stack-sm items-start">
+<div class="w-10 h-10 border border-border-subtle rounded flex items-center justify-center text-primary-container mb-2 bg-surface-container-lowest">
+<span class="material-symbols-outlined" data-icon="route">route</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Adapts as you answer</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Dynamic follow-ups probe the depth of your knowledge. If you give a shallow answer, it digs deeper immediately.</p>
+</div>
+<div class="feature-card bg-surface-gray border border-border-subtle rounded-xl p-stack-md flex flex-col gap-stack-sm items-start">
+<div class="w-10 h-10 border border-border-subtle rounded flex items-center justify-center text-primary-container mb-2 bg-surface-container-lowest">
+<span class="material-symbols-outlined" data-icon="fact_check">fact_check</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Structured feedback at the end</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">No vague platitudes. Receive a quantitative breakdown of your systemic design choices, error handling, and security posture.</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="flex flex-col items-center gap-stack-md p-stack-lg w-full bg-surface-gray dark:bg-surface-container-lowest border-t border-border-subtle font-label-code text-label-code">
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-on-surface opacity-80 hover:opacity-100 transition-opacity" href="#">Documentation</a>
+<a class="text-on-surface-variant hover:text-on-surface opacity-80 hover:opacity-100 transition-opacity" href="#">Privacy</a>
+<a class="text-on-surface-variant hover:text-on-surface opacity-80 hover:opacity-100 transition-opacity" href="#">Support</a>
+</div>
+<p class="text-on-surface-variant font-label-caps text-label-caps">© 2024 TECH_COHORT. UTILITARIAN_SYSTEM_V1</p>
+</footer>
+</body></html>
